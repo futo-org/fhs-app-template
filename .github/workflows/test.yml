@@ -21,7 +21,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up toolchain
-        uses: jdx/mise-action@c2a87611a18de5b3828c5652fe268e992400cb5c # v4.3.0
+        uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd # v5.6.1
 
       - name: Cache Go modules and build
         uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5.1.0
